@@ -1,0 +1,9 @@
+Pillow
+requests
+python-dotenv
+qrcode
+numpy
+opencv-python
+mediapipe
+rembg
+onnxruntime
